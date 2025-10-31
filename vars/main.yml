@@ -1,0 +1,6 @@
+
+app_dir: /opt/fastapi-docker
+image_name: fastapi-app
+container_name: fastapi-container
+ansible_user: ubuntu
+exposed_port: 9000
